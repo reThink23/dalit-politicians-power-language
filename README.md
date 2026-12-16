@@ -1,6 +1,8 @@
 # The Language of Power:<br>Language shifts among Parliamentary Group Leaders in the German Bundestag
 by Joel George, Annegret Hartmann, Viet Pham, Julius Stadtfeld
 
+Repository: https://github.com/reThink23/dalit-politicians-power-language
+
 In this project, we investigate *how the language of politicians changes when they become
 parliamentary group leaders in the German Bundestag* by using the Open Discourse Dataverse Dataset (Richter et al., 2020), which contains speeches from the Bundestag. 
 For the analysis, we compare their language before and during their time in the new position. 
