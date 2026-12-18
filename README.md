@@ -40,8 +40,6 @@ leader
 6. Pronouns
 7. Emotionality (VAD), POS tags
 
-## AI Usage
-
 ## References
 Hjorth, F. (2026). Losing Touch: The Rhetorical Cost of Governing. Comparative Political
 Studies, 59(5), 1010–1042. 10.1177/00104140251349646   
